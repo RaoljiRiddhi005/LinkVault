@@ -1,0 +1,18 @@
+﻿bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# User uploaded files
+wwwroot/uploads/*
+
+# Keep uploads folder
+!wwwroot/uploads/.gitkeep
+
+# Local database files
+*.mdf
+*.ldf
+
+# Secrets
+.env

@@ -1,0 +1,6 @@
+@LinkVault_HostAddress = http://localhost:5070
+
+GET {{LinkVault_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
