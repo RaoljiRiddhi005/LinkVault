@@ -20,7 +20,13 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="wwwroot\uploads\" />
+    <None Include=".github\workflows\dotnet.yml" />
   </ItemGroup>
 
+	<ItemGroup>
+		<Compile Remove="LinkVault.Tests\**\*.cs" />
+		<Content Remove="LinkVault.Tests\**\*" />
+		<None Remove="LinkVault.Tests\**\*" />
+	</ItemGroup>
+	
 </Project>

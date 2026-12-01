@@ -25,3 +25,6 @@ jobs:
 
       - name: Build application
         run: dotnet build --no-restore
+
+      - name: Run automated tests
+        run: dotnet test --no-build
